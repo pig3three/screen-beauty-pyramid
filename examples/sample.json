@@ -1,0 +1,19 @@
+{
+  "title": "示例作品",
+  "year": "2011",
+  "score_scale": 100,
+  "enable_lowest_tier": false,
+  "poster_title": "示例作品群芳谱，你认可吗？",
+  "portrait_mode": "photo",
+  "characters": [
+    {
+      "role": "示例角色",
+      "actor": "示例演员",
+      "still": "stills/character.jpg",
+      "selected": true,
+      "scores": {"五官": 19, "骨相": 18, "造型": 19, "镜头": 18, "气质": 18},
+      "total": 92,
+      "note": "请替换为真实素材，并由助手按剧照评测。"
+    }
+  ]
+}
